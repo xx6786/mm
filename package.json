@@ -1,0 +1,16 @@
+{
+  "name": "flop-auto-loop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FLOP testnet 领水-推理全自动循环一体包（proxy-claim + waiter-session）",
+  "dependencies": {
+    "@flop-labs/cli": "^0.12.2",
+    "@flop-labs/sdk": "^0.17.2",
+    "@polkadot/api": "^17.0.2",
+    "@polkadot/keyring": "^14.0.3",
+    "@polkadot/util": "^14.0.3",
+    "@polkadot/util-crypto": "^14.0.3",
+    "exceljs": "^4.4.0"
+  }
+}
